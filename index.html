@@ -1,0 +1,961 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>hbd bapakuu cintaku ♡</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700&family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --pink: #a78bfa;
+  --pink-dark: #c4b5fd;
+  --pink-light: #f5f0ff;
+  --text: #eee9ff;
+  --border: #8170d9;
+  --navy: #090b24;
+  --purple: #28144f;
+  --violet: #6536a8;
+  --lavender: #bba6ff;
+  --silver: #e5ddff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #090b24;
+  font-family: 'Fredoka', sans-serif;
+  color: var(--text);
+  overflow-x: hidden;
+}
+
+/* BACKGROUND FOTO MILIK KAMU + OVERLAY GALAXY */
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(5, 7, 25, .48),
+      rgba(17, 12, 48, .56),
+      rgba(33, 17, 62, .50)
+    ),
+    url("background.jpg");
+
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+/* CONTAINER */
+
+.phone {
+  width: 100%;
+  max-width: 360px;
+  min-height: 500px;
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  overflow: visible;
+  position: relative;
+}
+
+/* HALAMAN */
+
+.page {
+  display: none;
+  width: 100%;
+  min-height: 500px;
+  padding: 14px 18px;
+  text-align: center;
+  position: relative;
+  animation: fade .45s ease;
+}
+
+.page.active {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#page6 {
+  min-height: 560px;
+}
+
+.content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+}
+
+/* HALAMAN PASSWORD */
+
+#page1 {
+  background: rgba(17, 15, 48, .78);
+  border: 2px solid rgba(184, 157, 255, .65);
+  border-radius: 28px;
+  height: 500px;
+  min-height: 500px;
+
+  box-shadow:
+    0 15px 45px rgba(0, 0, 0, .4),
+    0 0 25px rgba(145, 103, 255, .25),
+    inset 0 0 25px rgba(123, 80, 190, .12);
+}
+
+/* HALAMAN TRANSPARAN */
+
+#page2,
+#page3,
+#page4,
+#page5,
+#page6 {
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+/* ANIMASI HALAMAN */
+
+@keyframes fade {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* HIASAN GALAXY */
+
+.bg {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  opacity: .85;
+  z-index: 1;
+}
+
+.bg span {
+  position: absolute;
+  color: #d6c7ff;
+  font-size: 24px;
+  animation: float 5s ease-in-out infinite;
+  text-shadow: 0 0 12px #a78bfa;
+}
+
+.bg span:nth-child(1) {
+  top: 8%;
+  left: 8%;
+}
+
+.bg span:nth-child(2) {
+  top: 20%;
+  right: 8%;
+  animation-delay: 1s;
+}
+
+.bg span:nth-child(3) {
+  top: 45%;
+  left: 5%;
+  animation-delay: 2s;
+}
+
+.bg span:nth-child(4) {
+  top: 60%;
+  right: 5%;
+  animation-delay: .5s;
+}
+
+.bg span:nth-child(5) {
+  bottom: 10%;
+  left: 12%;
+  animation-delay: 1.5s;
+}
+
+.bg span:nth-child(6) {
+  bottom: 18%;
+  right: 15%;
+  animation-delay: 2.5s;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0) rotate(-5deg);
+    opacity: .6;
+  }
+
+  50% {
+    transform: translateY(-12px) rotate(5deg);
+    opacity: 1;
+  }
+}
+
+/* TEKS */
+
+h1, h2, h3, p {
+  margin-top: 0;
+}
+
+h1 {
+  font-size: 26px;
+  line-height: 1.15;
+  color: var(--pink-dark);
+  margin-bottom: 8px;
+  text-shadow: 0 0 12px rgba(167, 139, 250, .25);
+}
+
+h2 {
+  font-size: 22px;
+  line-height: 1.25;
+  margin-bottom: 10px;
+  color: #e4dcff;
+}
+
+p {
+  font-size: 15px;
+  line-height: 1.5;
+  margin-bottom: 10px;
+}
+
+.small {
+  font-size: 13px;
+  opacity: .75;
+  color: #d1c5ff;
+}
+
+/* FOTO */
+
+.photo {
+  width: 100%;
+  height: 125px;
+  object-fit: cover;
+  border-radius: 18px;
+  border: 4px solid white;
+
+  box-shadow:
+    0 8px 20px rgba(100, 70, 180, .3);
+
+  margin-bottom: 10px;
+}
+
+.character {
+  width: 150px;
+  height: 150px;
+  object-fit: contain;
+  margin: 10px auto;
+  display: block;
+}
+
+/* TOMBOL */
+
+.btn {
+  background: linear-gradient(135deg, #8870dc, #593a9b);
+  color: white;
+  border: 2px solid #b9a5ff;
+  border-radius: 30px;
+  padding: 10px 20px;
+  font-family: 'Fredoka', sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+
+  box-shadow:
+    0 5px 15px rgba(0, 0, 0, .2),
+    0 0 12px rgba(150, 115, 255, .25);
+
+  transition: .2s;
+  margin: 4px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  background: linear-gradient(135deg, #a18af0, #7048b9);
+}
+
+.btn:active {
+  transform: scale(.96);
+}
+
+.btn.white {
+  background: rgba(255, 255, 255, .12);
+  border-color: #bbaaff;
+  color: #eee8ff;
+}
+
+/* PASSWORD */
+
+.password-title {
+  margin-top: 2px;
+}
+
+.password-title h1 {
+  font-size: 23px;
+  line-height: 1.15;
+  margin-bottom: 6px;
+}
+
+.password-title p {
+  font-size: 14px;
+  line-height: 1.4;
+  margin-bottom: 8px;
+  color: #ded5ff;
+}
+
+.pass-display {
+  font-size: 19px;
+  letter-spacing: 6px;
+  color: #c4b5fd;
+  height: 25px;
+  margin: 4px 0 12px;
+  text-shadow: 0 0 10px #a78bfa;
+}
+
+/* KEYPAD */
+
+.keypad {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  max-width: 300px;
+  margin: auto;
+}
+
+.key {
+  height: 43px;
+  border-radius: 13px;
+  background: rgba(255, 255, 255, .1);
+  border: 2px solid #8170c9;
+  color: #eee7ff;
+  font-family: 'Fredoka', sans-serif;
+  font-size: 18px;
+
+  box-shadow:
+    0 4px 8px rgba(0, 0, 0, .15),
+    inset 0 0 10px rgba(160, 130, 255, .08);
+
+  transition: .15s;
+  cursor: pointer;
+}
+
+.key:hover {
+  background: rgba(167, 139, 250, .25);
+}
+
+.key:active {
+  transform: scale(.94);
+  background: rgba(167, 139, 250, .4);
+}
+
+.hint {
+  margin-top: 12px;
+  font-size: 13px;
+  color: #c4b5fd;
+}
+
+/* KOTAK PESAN */
+
+.message-box {
+  background: rgba(16, 14, 44, .78);
+  border: 2px solid rgba(165, 143, 255, .6);
+  border-radius: 22px;
+  padding: 18px 16px;
+  text-align: left;
+
+  box-shadow:
+    0 8px 20px rgba(0, 0, 0, .2),
+    0 0 15px rgba(130, 100, 220, .12);
+
+  margin-top: 12px;
+  max-height: 310px;
+  overflow-y: auto;
+  color: #eee9ff;
+}
+
+.message-box p {
+  font-size: 14px;
+  line-height: 1.5;
+  margin-bottom: 14px;
+}
+
+.message-box p:last-child {
+  margin-bottom: 0;
+}
+
+.message-box::-webkit-scrollbar {
+  width: 5px;
+}
+
+.message-box::-webkit-scrollbar-thumb {
+  background: #8870dc;
+  border-radius: 10px;
+}
+
+/* LOVE BERTERBANGAN */
+
+.heart {
+  position: fixed;
+  bottom: -40px;
+  left: 0;
+  font-size: 20px;
+  pointer-events: none;
+  z-index: 999;
+  animation: loveFloat 5s ease-in forwards;
+
+  filter:
+    drop-shadow(0 3px 8px rgba(167, 139, 250, .5));
+}
+
+@keyframes loveFloat {
+  0% {
+    transform: translateY(0) translateX(0) rotate(0deg) scale(.5);
+    opacity: 0;
+  }
+
+  15% {
+    opacity: 1;
+    transform: translateY(-80px) translateX(5px) rotate(-10deg) scale(1);
+  }
+
+  40% {
+    transform: translateY(-280px) translateX(-25px) rotate(15deg) scale(1.1);
+  }
+
+  70% {
+    transform: translateY(-500px) translateX(25px) rotate(-15deg) scale(.9);
+    opacity: .9;
+  }
+
+  100% {
+    transform: translateY(-850px) translateX(-10px) rotate(25deg) scale(.7);
+    opacity: 0;
+  }
+}
+
+/* MUSIK */
+
+.music-btn {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #9c83f0, #50318d);
+  color: white;
+  font-size: 23px;
+  border: 2px solid #c5b4ff;
+  z-index: 99;
+
+  box-shadow:
+    0 5px 20px rgba(80, 50, 160, .4),
+    0 0 15px rgba(180, 150, 255, .3);
+
+  display: none;
+  cursor: pointer;
+}
+
+.music-btn.show {
+  display: block;
+}
+
+.music-btn.playing {
+  animation: spin 3s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* GALERI 4 FOTO POTRAIT */
+
+.photo-slider {
+  display: flex;
+  gap: 12px;
+  width: 100%;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  padding: 8px 2px 14px;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+
+.photo-slider::-webkit-scrollbar {
+  display: none;
+}
+
+.portrait-photo {
+  flex: 0 0 82%;
+  width: 82%;
+  height: 390px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 20px;
+  border: 4px solid #d6c8ff;
+
+  box-shadow:
+    0 8px 20px rgba(0, 0, 0, .3),
+    0 0 15px rgba(167, 139, 250, .25);
+
+  scroll-snap-align: center;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 500px) {
+  .app {
+    padding: 12px;
+    background-attachment: scroll;
+  }
+
+  .phone {
+    width: 100%;
+    max-width: 360px;
+    min-height: 500px;
+  }
+
+  #page1 {
+    height: 500px;
+    min-height: 500px;
+    border-radius: 28px;
+  }
+
+  #page2,
+  #page3,
+  #page4,
+  #page5,
+  #page6 {
+    min-height: 500px;
+    padding: 14px 18px;
+  }
+
+  .photo {
+    height: 125px;
+  }
+
+  .portrait-photo {
+    height: 390px;
+  }
+
+  h1 {
+    font-size: 23px;
+  }
+
+  .message-box {
+    padding: 18px 16px;
+  }
+}
+
+/* HP KECIL */
+
+@media (max-width: 380px) {
+  .phone {
+    max-width: 340px;
+  }
+
+  #page1 {
+    height: 500px;
+    min-height: 500px;
+  }
+
+  .page {
+    padding: 12px 14px;
+  }
+
+  .photo {
+    height: 115px;
+  }
+
+  .keypad {
+    gap: 7px;
+  }
+
+  .key {
+    height: 40px;
+    font-size: 17px;
+  }
+}
+
+#page1 .photo {
+  display: block;
+  width: 85px;
+  height: 85px;
+  object-fit: contain;
+  margin: 10px auto 12px;
+  border: none !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  background: transparent !important;
+  padding: 0 !important;
+}
+</style>
+</head>
+
+<body>
+
+<div class="app">
+<div class="phone">
+
+<div class="bg">
+  <span>✦</span>
+  <span>✧</span>
+  <span>♡</span>
+  <span>✦</span>
+  <span>⋆</span>
+  <span>✧</span>
+</div>
+
+<!-- PAGE 1: PASSWORD -->
+
+<section class="page active" id="page1">
+<div class="content">
+
+  <div class="password-title">
+    <h1>Bismillah,.</h1>
+    <p>Hai sayanggg ku bapak ku cinta kuu,.<br>This is for u. 💗</p>
+  </div>
+
+  <img src="icon5.webp" class="photo" alt="Foto kita">
+
+  <div class="pass-display" id="passDisplay">♡♡♡♡♡♡</div>
+
+  <div class="keypad">
+    <button class="key" onclick="pressKey('1')">1</button>
+    <button class="key" onclick="pressKey('2')">2</button>
+    <button class="key" onclick="pressKey('3')">3</button>
+    <button class="key" onclick="pressKey('4')">4</button>
+    <button class="key" onclick="pressKey('5')">5</button>
+    <button class="key" onclick="pressKey('6')">6</button>
+    <button class="key" onclick="pressKey('7')">7</button>
+    <button class="key" onclick="pressKey('8')">8</button>
+    <button class="key" onclick="pressKey('9')">9</button>
+    <button class="key" onclick="pressKey('0')" style="grid-column:2">0</button>
+    <button class="key" onclick="deleteKey()" aria-label="Hapus angka">⌫</button>
+  </div>
+
+</div>
+</section>
+
+<!-- PAGE 2: WARNING -->
+
+<section class="page" id="page2">
+<div class="content">
+
+  <img src="icon1.webp" class="character" alt="Karakter lucu">
+
+  <h1 style="color:#e2d7ff;">⚠️ WARNING</h1>
+  <h2>DI Baca Sampai Selesai Yaa...</h2>
+
+  <button class="btn" onclick="nextPage(3); startMusic();">
+    okeiii, sayang ♡
+  </button>
+
+</div>
+</section>
+
+<!-- PAGE 3: BIRTHDAY -->
+
+<section class="page" id="page3">
+<div class="content">
+
+  <img src="icon2.webp" class="character" alt="Karakter lucu">
+
+  <h1>Desember ❤️ 30❤️</h1>
+  <h2>your birthday</h2>
+
+  <div class="message-box">
+    <p>Semoga di sehat kan selalu makin banyak rezeki nya makin lancar kerjaan nyaa, di kuat kan iman nyaa dan bisa menghadapi ke ekonomian yang keras ini.</p>
+  </div>
+
+  <button class="btn" onclick="nextPage(4)">next ♡</button>
+
+</div>
+</section>
+
+<!-- PAGE 4: THANK YOU -->
+
+<section class="page" id="page4">
+<div class="content">
+
+  <img src="icon3.webp" class="character" alt="Karakter lucu">
+
+  <div class="message-box">
+    <p>Petama-tama saya mengucap terimakasih ke sampean yang sudah mau mengenal saya di tanggal 25/08/2024,. Di pikir-pikir udah hampir 3 tahun yaa saya mengenal sampean, emmm Cocwiitttt.</p>
+  </div>
+
+  <button class="btn" onclick="nextPage(5)">next ♡</button>
+
+</div>
+</section>
+
+<!-- PAGE 5: LONG MESSAGE -->
+
+<section class="page" id="page5">
+<div class="content">
+
+  <h1><em>A message for you..</em></h1>
+
+  <div class="message-box">
+
+    <p>Jangan gampang emosi, yaa walaupun itu saya yg membuat sampean emosi, jangan merasa sampean tidak bermanfaat di mata orng lain, dan jangan sungkan minta bantuan ke saya. Biar kita bisa usahakan sama-sama..</p>
+
+    <p>Woppyuuu bapakk</p>
+
+    <p>Sayang boleh cerita gakk.?? Boleh yaaa hehehe</p>
+
+    <p>Tau gak hal yang membuat saya yakin dengan sampean,. Selama dengan sampean hidup saya terasa nyaman dan tentram, dri beberapa orng yang pernah hadir di kehidupan saya bahkan keluarga saya, hati saya bisa hancur luluh ketika sampean pelukk saya,.</p>
+
+    <p>Maaf yaa sayang udah bikin sampean capek dengan hadir nya saya di kehidupan sampean,.</p>
+
+    <p>Pasti capek yaa ngadepin saya yang gak pernah dapat kasih sayang keluarga mulai dari kecil,.🥹🙏 Gak pernah ngerasain rasanya di peluk, gak pernah ngerasain di sayang, gak pernah ngerasain di cium, gak pernah ngerasain di hati-hatiin,. Dan semuanya udah sampean sampaikan ke saya,.</p>
+
+    <p>Makasih yaa bapak udah hadir di dalam hidup saya degan cara yang seperti ini, miss uuuuuu🩷</p>
+
+    <p>Terlalu Banyak banget yaa saya ngucapin maaf Terus-menerus ke sampean, maaf lagi yaa, cuma itu yang bisa saya ucapkan buat bisa mencair kan suasana biar tidak berkepanjangan, yaa walaupun saya selalu belum bisaa menjadi yang terbaik buat pilihan sampean,.</p>
+
+    <p>Tapi Kalo dari orng yang bertanya tentang sampean sayaa akan jawab sampean orng yang sangat baik,. Baik dalam segala Hall. Titik no debat,..☝🏻</p>
+
+    <p>Hehehe terlalu berlebihan yaa,. Oke sekarang serius,.</p>
+
+    <p>Semoga kedepannya sampean selalu sehat, selalu dalam lindungan yang memberikan jalan terbaik di kehidupan sampean, dan yaa allah maaf terkesan maksa semoga selalu bisa merayakan bapak ku satu ini di tahun tahun berikutnya Aminnn,.</p>
+
+    <p>Udahh ahh terlalu panjang banget ini kata-kata nya kalo ini berbentuk VN pasti sampean sudah marah marah,. Aslinya saya suka liat sampean khawatir dengn saya walaupun sampean selalu menyembunyikan rasa kekhawatiran itu. tpi hati saya selalu berbunga-bunga kalo ada kalimat hati-hati, nanti kabarin kalo udah sampean,,.</p>
+
+    <p>Ini permintaan terakhir,. Kok jadi permintaan nya ke saya,. Gak papa dehh sekalian saja hehehe...b</p>
+
+    <p>Jangan pernah tinggalin saya yaa, jangan cuekin saya berhari-hari yaa cinta kuu,. Aslinya saya takutt banget kalo sampean sudah diamin saya berhari-hari,. Ovt saya langsung naik, dan saya ngerasa harus nya kalimat itu gak saya ucapkan biar gak terjadi hal seperti inii,  apa aku ndak pantas yaa jadi pasangan nya setiap saat bikin dia emosi trus,. Kdang selalu terlintas hal seperti ituu.,</p>
+
+    <p>Terimakasih Sayang kuu, udah bisa bertahan selama ini dengan saya dengan smua waktu yang berjalan naik turun nya perasaan sampean ke sayaa,. Maaf yaa kalimat nya gak romantis dan gak bisa membuat terkesan di sampean,.</p>
+
+    <p>Krna saya mau sampean liat aslinya saya tanpa topeng dri orng lainn,.</p>
+
+    <p>Woppyuuu bapak ku cinta kuuu🩷 Cieee 32 taunnnnn🥳🥳🥳</p>
+
+  </div>
+
+  <button class="btn" onclick="nextPage(6)">next ♡</button>
+
+</div>
+</section>
+
+<!-- PAGE 6: 4 FOTO POTRAIT -->
+
+<section class="page" id="page6">
+<div class="content">
+
+  <h1>Our little memories</h1>
+
+  <div class="photo-slider" id="photoSlider">
+
+    <img src="foto1.jpg" class="portrait-photo" alt="Foto kenangan 1">
+    <img src="foto2.jpg" class="portrait-photo" alt="Foto kenangan 2">
+    <img src="foto3.jpg" class="portrait-photo" alt="Foto kenangan 3">
+    <img src="foto4.jpg" class="portrait-photo" alt="Foto kenangan 4">
+
+  </div>
+
+  <p class="small">← swipe untuk melihat foto lainnya →</p>
+
+  <button class="btn" onclick="location.reload()">replay ♡</button>
+
+</div>
+</section>
+
+</div>
+</div>
+
+<!-- MUSIK -->
+
+<audio id="music" loop preload="auto">
+  <source src="musik.mp3" type="audio/mpeg">
+</audio>
+
+<button class="music-btn" id="musicBtn" onclick="toggleMusic()">♪</button>
+
+<script>
+let currentPage = 1;
+let password = "";
+
+const correctPassword = "301294";
+
+const music = document.getElementById("music");
+const musicBtn = document.getElementById("musicBtn");
+
+/* PINDAH HALAMAN */
+
+function nextPage(page) {
+  document.querySelectorAll(".page").forEach(p => {
+    p.classList.remove("active");
+  });
+
+  const targetPage = document.getElementById("page" + page);
+
+  if (!targetPage) return;
+
+  targetPage.classList.add("active");
+  currentPage = page;
+
+  if (page > 1) {
+    musicBtn.classList.add("show");
+  }
+
+  window.scrollTo(0, 0);
+
+  if (page === 2 || page === 4 || page === 5 || page === 6) {
+    createHearts();
+  }
+}
+
+/* PASSWORD */
+
+function updatePasswordDisplay() {
+  document.getElementById("passDisplay").textContent =
+    "●".repeat(password.length) +
+    "♡".repeat(6 - password.length);
+}
+
+function pressKey(num) {
+  if (password.length >= 6) return;
+
+  password += num;
+  updatePasswordDisplay();
+
+  if (password.length === 6) {
+    setTimeout(() => {
+      if (password === correctPassword) {
+        nextPage(2);
+        startMusic();
+      } else {
+        alert("salahh ayang 😭 coba lagi yaa!");
+        password = "";
+        updatePasswordDisplay();
+      }
+    }, 300);
+  }
+}
+
+function deleteKey() {
+  password = password.slice(0, -1);
+  updatePasswordDisplay();
+}
+
+/* MUSIK */
+
+function startMusic() {
+  music.play().then(() => {
+    musicBtn.classList.add("playing");
+  }).catch(() => {
+    console.log("Browser menunggu interaksi untuk memutar musik.");
+  });
+}
+
+function toggleMusic() {
+  if (music.paused) {
+    startMusic();
+  } else {
+    music.pause();
+    musicBtn.classList.remove("playing");
+  }
+}
+
+/* AUTOPLAY */
+
+window.addEventListener("load", () => {
+  music.volume = 0.7;
+  startMusic();
+});
+
+/* MUSIK SETELAH INTERAKSI PENGGUNA */
+
+document.addEventListener("click", () => {
+  if (music.paused) {
+    startMusic();
+  }
+}, { once: true });
+
+document.addEventListener("touchstart", () => {
+  if (music.paused) {
+    startMusic();
+  }
+}, { once: true });
+
+/* LOVE BERTERBANGAN */
+
+function createHearts() {
+  const hearts = [
+    "💜",
+    "♡",
+    "✦",
+    "✨",
+    "💗",
+    "⋆"
+  ];
+
+  for (let i = 0; i < 18; i++) {
+    setTimeout(() => {
+      const heart = document.createElement("div");
+
+      heart.className = "heart";
+
+      heart.textContent =
+        hearts[Math.floor(Math.random() * hearts.length)];
+
+      heart.style.left =
+        (Math.random() * 100) + "vw";
+
+      heart.style.fontSize =
+        (14 + Math.random() * 16) + "px";
+
+      heart.style.animationDuration =
+        (4 + Math.random() * 3) + "s";
+
+      heart.style.animationDelay =
+        (Math.random() * .5) + "s";
+
+      document.body.appendChild(heart);
+
+      setTimeout(() => {
+        heart.remove();
+      }, 8000);
+
+    }, i * 180);
+  }
+}
+
+/* LOVE MUNCUL BERKALA */
+
+setInterval(() => {
+  if (currentPage > 1) {
+    createHearts();
+  }
+}, 9000);
+</script>
+
+</body>
+</html>
