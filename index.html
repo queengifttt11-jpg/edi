@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="id">
 <head>
@@ -41,7 +40,7 @@ body {
   overflow-x: hidden;
 }
 
-/* BACKGROUND FOTO MILIK KAMU + OVERLAY GALAXY */
+/* BACKGROUND GALAXY */
 
 .app {
   min-height: 100vh;
@@ -96,7 +95,7 @@ body {
   align-items: center;
 }
 
-#page6 {
+#page7 {
   min-height: 560px;
 }
 
@@ -127,14 +126,15 @@ body {
 #page3,
 #page4,
 #page5,
-#page6 {
+#page6,
+#page7 {
   background: transparent;
   border: none;
   border-radius: 0;
   box-shadow: none;
 }
 
-/* ANIMASI HALAMAN */
+/* ANIMASI */
 
 @keyframes fade {
   from {
@@ -550,7 +550,8 @@ p {
   #page3,
   #page4,
   #page5,
-  #page6 {
+  #page6,
+  #page7 {
     min-height: 500px;
     padding: 14px 18px;
   }
@@ -614,6 +615,7 @@ p {
   background: transparent !important;
   padding: 0 !important;
 }
+
 </style>
 </head>
 
@@ -714,7 +716,7 @@ p {
 </div>
 </section>
 
-<!-- PAGE 5: LONG MESSAGE -->
+<!-- PAGE 5: PESAN AWAL -->
 
 <section class="page" id="page5">
 <div class="content">
@@ -727,7 +729,21 @@ p {
 
     <p>Woppyuuu bapakk</p>
 
-    <p>Sayang boleh cerita gakk.?? Boleh yaaa hehehe</p>
+  </div>
+
+  <button class="btn" onclick="nextPage(6)">next ♡</button>
+
+</div>
+</section>
+
+<!-- PAGE 6: LANJUTAN PESAN -->
+
+<section class="page" id="page6">
+<div class="content">
+
+  <h1><em>Sayang boleh cerita gakk.?? Boleh yaaa hehehe</em></h1>
+
+  <div class="message-box">
 
     <p>Tau gak hal yang membuat saya yakin dengan sampean,. Selama dengan sampean hidup saya terasa nyaman dan tentram, dri beberapa orng yang pernah hadir di kehidupan saya bahkan keluarga saya, hati saya bisa hancur luluh ketika sampean pelukk saya,.</p>
 
@@ -747,7 +763,7 @@ p {
 
     <p>Udahh ahh terlalu panjang banget ini kata-kata nya kalo ini berbentuk VN pasti sampean sudah marah marah,. Aslinya saya suka liat sampean khawatir dengn saya walaupun sampean selalu menyembunyikan rasa kekhawatiran itu. tpi hati saya selalu berbunga-bunga kalo ada kalimat hati-hati, nanti kabarin kalo udah sampean,,.</p>
 
-    <p>Ini permintaan terakhir,. Kok jadi permintaan nya ke saya,. Gak papa dehh sekalian saja hehehe...b</p>
+    <p>Ini permintaan terakhir,. Kok jadi permintaan nya ke saya,. Gak papa dehh sekalian saja hehehe...</p>
 
     <p>Jangan pernah tinggalin saya yaa, jangan cuekin saya berhari-hari yaa cinta kuu,. Aslinya saya takutt banget kalo sampean sudah diamin saya berhari-hari,. Ovt saya langsung naik, dan saya ngerasa harus nya kalimat itu gak saya ucapkan biar gak terjadi hal seperti inii,  apa aku ndak pantas yaa jadi pasangan nya setiap saat bikin dia emosi trus,. Kdang selalu terlintas hal seperti ituu.,</p>
 
@@ -755,21 +771,19 @@ p {
 
     <p>Krna saya mau sampean liat aslinya saya tanpa topeng dri orng lainn,.</p>
 
-    <p>Woppyuuu bapak ku cinta kuuu🩷 Cieee 32 taunnnnn🥳🥳🥳</p>
-
   </div>
 
-  <button class="btn" onclick="nextPage(6)">next ♡</button>
+  <button class="btn" onclick="nextPage(7)">next ♡</button>
 
 </div>
 </section>
 
-<!-- PAGE 6: 4 FOTO POTRAIT -->
+<!-- PAGE 7: 4 FOTO POTRAIT -->
 
-<section class="page" id="page6">
+<section class="page" id="page7">
 <div class="content">
 
-  <h1>Our little memories</h1>
+  <h1>Woppyuuu bapak ku cinta kuuu🩷 Cieee 32 taunnnnn🥳🥳🥳</h1>
 
   <div class="photo-slider" id="photoSlider">
 
@@ -827,7 +841,7 @@ function nextPage(page) {
 
   window.scrollTo(0, 0);
 
-  if (page === 2 || page === 4 || page === 5 || page === 6) {
+  if (page === 2 || page === 4 || page === 5 || page === 6 || page === 7) {
     createHearts();
   }
 }
@@ -955,6 +969,7 @@ setInterval(() => {
     createHearts();
   }
 }, 9000);
+
 </script>
 
 </body>
